@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Generador de frases</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+  <h1>Generador de frases 🔥</h1>
+  <button onclick="generar()">Generar frase</button>
+  <p id="frase"></p>
+
+  <script>
+    const frases = [
+      "Nunca te rindas 💪",
+      "El éxito empieza hoy 🚀",
+      "Cree en ti ✨",
+      "Hazlo sin miedo 🔥",
+      "Todo es posible 🌍"
+    ];
+
+    function generar() {
+      const random = Math.floor(Math.random() * frases.length);
+      document.getElementById("frase").innerText = frases[random];
+    }
+  </script>
+</body>
+</html>
